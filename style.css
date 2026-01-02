@@ -1,0 +1,146 @@
+:root {
+  --bg: #0b1c2e;
+  --card: #1b2b3c;
+  --accent: #00b4d8;
+  --text: #e0e0e0;
+  --shadow: 0 8px 28px rgba(0, 0, 0, 0.4);
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0
+}
+
+html,
+body {
+  height: 100%;
+  background: var(--bg);
+  color: var(--text);
+  font-family: "Cairo", sans-serif;
+}
+
+.page {
+  max-width: 1100px;
+  margin: auto;
+  padding: 40px 20px;
+  text-align: center;
+}
+
+h1 {
+  font-size: clamp(28px, 4vw, 46px);
+  color: var(--accent);
+  margin-bottom: 12px;
+}
+
+.subtitle {
+  font-size: clamp(16px, 2vw, 22px);
+  color: #ccc;
+  margin-bottom: 40px;
+}
+
+.buttons-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 20px;
+  justify-content: center;
+  align-items: center;
+}
+
+.btn {
+  background: var(--card);
+  color: var(--text);
+  border: 2px solid var(--accent);
+  border-radius: 16px;
+  padding: 40px 0;
+  box-shadow: var(--shadow);
+  font-size: clamp(20px, 2vw, 26px);
+  cursor: pointer;
+  transition: transform 0.2s ease, background 0.2s ease;
+}
+
+.btn:hover {
+  background: var(--bg);
+  color: var(--text);
+  transform: translateY(-5px);
+}
+
+.iron {
+  background: #b71c1c;
+}
+
+.phosphate {
+  background: #ff8c00;
+}
+
+.manganese {
+  background: #6a1b9a;
+}
+
+.gypsum {
+  background: #500647;
+}
+
+.salt {
+  background: #1c5673;
+}
+
+.energy {
+  background: #fbc02d;
+  color: #000;
+}
+
+.map {
+  background: #0e6626;
+}
+
+.btrol{
+  background: #3e2723;
+}
+
+.ghaz{
+  background: #004d40;
+}
+
+.fahm{
+  background: #0a2a2a;
+}
+.naql{
+  background: #d57419;
+}
+
+span {
+  display: block;
+  margin-top: 10px;
+  font-weight: 700
+}
+
+@media(max-width:500px) {
+  .btn {
+    padding: 28px 0;
+  }
+}
+
+.page-content {
+  max-width: 900px;
+  margin: auto;
+  padding: 40px 20px;
+  text-align: center;
+}
+
+.page-content a {
+  display: inline-block;
+  margin-top: 40px;
+  color: var(--accent);
+  font-weight: 700;
+  text-decoration: none;
+  border: 2px solid var(--accent);
+  padding: 10px 20px;
+  border-radius: 10px;
+  transition: 0.2s;
+}
+
+.page-content a:hover {
+  background: var(--accent);
+  color: #fff;
+}

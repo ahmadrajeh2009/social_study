@@ -1,0 +1,126 @@
+@import url('https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700&display=swap');
+
+:root {
+    --bg: #0b1c2e;
+    --card: #162434;
+    --accent: #00b4d8;
+    --text: #e0e0e0;
+    --shadow: 0 6px 20px rgba(0, 0, 0, 0.35);
+}
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+html,
+body {
+    height: 100%;
+    background: var(--bg);
+    color: var(--text);
+    font-family: "Cairo", sans-serif;
+    scroll-behavior: smooth;
+}
+
+.container {
+    max-width: 1100px;
+    margin: auto;
+    padding: 30px 20px 60px;
+}
+
+.back {
+    position: absolute;
+    right: 20px;
+    background: var(--accent);
+    color: var(--bg);
+    border: none;
+    border-radius: 50px;
+    padding: 0.6rem 1.2rem;
+    font-size: 1.1rem;
+    font-weight: bold;
+    cursor: pointer;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+    transition: background 0.3s ease, transform 0.2s ease;
+}
+
+.back:hover {
+    background: var(--accent);
+    transform: scale(1.05);
+}
+
+header {
+    text-align: center;
+    margin-bottom: 40px;
+}
+
+header h1 {
+    color: var(--accent);
+    font-size: clamp(26px, 4vw, 42px);
+    margin-bottom: 10px;
+}
+
+.grid {
+    display: grid;
+    gap: 24px;
+    grid-template-columns: 1fr;
+}
+
+.card {
+    background: var(--card);
+    border-radius: 18px;
+    padding: 24px 20px 32px;
+    box-shadow: var(--shadow);
+    transition: transform .3s ease, box-shadow .3s ease;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 28px rgba(0, 0, 0, 0.45);
+}
+
+.card h2 {
+    color: var(--accent);
+    margin-bottom: 14px;
+    font-size: clamp(22px, 2.5vw, 30px);
+    border-right: 4px solid var(--accent);
+    padding-right: 10px;
+}
+
+.card p {
+    line-height: 1.8;
+    font-size: clamp(15px, 1.4vw, 18px);
+    margin-bottom: 14px;
+    text-align: justify;
+}
+
+.hero {
+    margin: 20px auto;
+    text-align: center;
+}
+
+.hero img {
+    max-width: 100%;
+    height: auto;
+    border-radius: 12px;
+    box-shadow: var(--shadow);
+    border: 2px solid rgba(255, 255, 255, 0.08);
+}
+
+@media(min-width:768px) {
+    .grid {
+        grid-template-columns: repeat(auto-fit, minmax(480px, 1fr));
+    }
+}
+
+a,
+button {
+    color: var(--accent);
+    text-decoration: none;
+    transition: 0.2s;
+}
+
+a:hover {
+    color: #fff;
+    text-shadow: 0 0 8px var(--accent);
+}
